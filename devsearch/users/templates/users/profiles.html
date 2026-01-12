@@ -1,0 +1,38 @@
+{% extends 'main.html' %}
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Docum</title>
+  </head>
+  <body>
+    {% block content %}
+        <p>Profiles</p>
+        
+        <div class="profilecontainer">
+          {% for x in Profile %}
+            
+            <a href='profile/{{x.id}}'>    
+            
+
+                <div class="profilecard">
+                    <img  src="{{x.profile_image.url}}"  class="profile_img">
+                    <div>{{x.name}}</div>
+                    {% for x in x.skill_set.all %}
+                        <div>{{x}}</div>
+                    {% endfor %}
+                    <div>{{x.email}}</div>
+                    <i class="fa-brands fa-linkedin fa-lg" style="color:#0091ff;"></i>
+                    <i class="fa-brands fa-github"></i>
+
+                </div>
+            </a>             
+          {% endfor %}
+        
+        </div>
+    {% endblock content %}
+  </body>
+</html>
+

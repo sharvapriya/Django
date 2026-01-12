@@ -1,0 +1,67 @@
+{% extends 'main.html' %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- <p> My Projects are:</p> -->
+  
+
+    {% block content %}
+      <p class="first_line">SEARCH FOR PROJECTS</p>
+      <div class="search_bar">
+        <input type="text" placeholder="search for project title" class="input_search">
+        <button class="search_btn">Search</button>
+      </div>
+      
+    
+      <div class="projectcontainer">
+        {%  for x in value %}
+          <a href="{% url 'project' x.id %}" style="text-decoration: none; color: black;">
+              <div class="projectcard">
+                  <img class="app_img" src="{{x.projectImage.url}}" alt="">
+                  <div class='projecttitle'>{{x.title}}</div> 
+                  
+                  <div class="update">
+                      <a href="{% url 'updateproject' x.id %}">Edit</a>      <!-- href is given using name attribute in urls. (dynamic routing) -->
+                      <a href="{% url 'deleteproject' x.id %}">Delete</a>
+                  </div>
+              </div>
+      
+          </a>
+        {% endfor %} 
+      </div>
+    
+    {% endblock content %}  
+    
+    <!-- 3.To display link and if click then it moves to next page -->
+      <!-- <ul>
+          {% for x in projects %}
+            <li>{{x.id}}.<a href="project/{{x.id}}"> {{x.title}}</a> --{{x.desc}}
+      
+            </li>
+          {% endfor %}
+           
+      </ul> -->
+    
+
+   
+    <!--2. conditional statements: -->
+    <!-- {% if val1 > val2 and val1 > val3 %}
+    <p> val1 is greater </p>
+    {% elif val2 > val1 and val2 > val3 %}
+    <p> val2 is greater</p>
+    {% else %}
+    <p> val3 is greater</p>
+    {% endif %} -->
+
+    <!--1.to get multiple values -->
+    <!-- <p>project 1 {{val1}}</p>
+    <p>project 2 {{val2}}</p>
+    <p>project 3 {{val3}}</p> -->
+  
+</body>
+</html>

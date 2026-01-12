@@ -1,0 +1,191 @@
+*{
+    margin:0;
+    padding:0;
+}
+.logo{
+    width:5vw;
+    border-radius:50%;
+}
+.demo{
+    display: flex;
+    color: white;
+    text-decoration:none;
+    
+}
+.navbar{
+    background-color: rgb(9, 70, 185);
+    display:flex;
+    justify-content: space-between;
+    color: white;
+    text-decoration: none;
+    align-items: center;
+    padding:0.8rem 2rem;
+    font-size: larger;
+}
+.navbar .left-side{
+    display: flex;
+}
+.navbar .right-side{
+    display: flex;
+    margin-right:20px;
+    gap:10px;
+    align-items: center;
+}
+.search_bar{
+   
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+    gap:1rem;
+    
+}
+.input_search{
+    height: 7vh;
+    weight:30wh;
+    padding-left:1rem;
+}
+.navmenu{
+    display: flex;
+    gap:3rem;
+    align-items: center;
+}
+.nav_btn{
+    font-size: medium;
+    height: 2rem;
+    width: 9vw;
+    border: 1px solid gray;
+    background-color: rgb(231, 150, 27);
+    border-radius: 0.5rem;
+}
+ .search_btn{
+    border-radius:10px;
+    width: 10%;
+    background-color: gray;
+    color: white;
+    font-weight: bold;
+ }
+ .first_line{
+    margin-top: 10px;
+    font-size: 2rem;
+    word-spacing: 10px;
+    display: flex;
+    text-align: center;
+    justify-content: center;
+
+ }
+.app_img{
+    height:200px;
+    width:300px;
+    
+
+}
+
+.update{
+    height:10px;
+    background-color: rgb(171, 125, 223);
+    display: flex;
+    color: white;
+    text-align: center;
+    justify-content: center;
+    text-decoration: none;
+    gap:10px;
+}
+.projecttitle{
+    height:10px;
+    text-align: center;
+    justify-content: center;
+    font-size: large;
+    color: white;
+    justify-content: center;
+}
+
+/* .projectcontainer{
+
+    /* padding: 2vw 2vw;
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(200px,1fr) );  */
+
+    /* padding: 2vw;
+    display: grid;
+    grid-template-columns:repeat((auto-fit,minmax(280px,1fr) ); 
+    margin:0 5%; */
+/* 
+    padding: 2vw ;
+    display: grid;
+    grid-template-columns: repeat(auto-fill,minmax(280px,1fr) ); 
+    row-gap: 2vw;
+    margin:0 5%; */
+
+
+/* 
+}
+.projectcard{ */
+    /* background-color: blueviolet;
+    border-radius: 0.5rem;
+    display: grid;
+    justify-content: center;
+    text-align: center;
+    overflow: hidden; */
+/* 
+    color: white;
+    height:100%;
+    background-color: rgb(131, 58, 199);
+    border-radius: 0.5rem;
+    display: grid;
+    justify-content: center;
+    text-align: center;
+    overflow: hidden;
+    margin:20px;
+
+    
+} */ 
+/*  styles of user templates  */
+.projectcontainer{
+    background-color: black;
+    padding: 2vw ;
+    display: grid;
+    grid-template-columns: repeat(auto-fill,minmax(280px,1fr) ); 
+    row-gap: 2vw;
+    margin:0 5%;
+    
+}
+.projectcard{
+    color: white;
+    height:100%;
+    background-color: rgb(131, 58, 199);
+    border-radius: 0.5rem;
+    display: grid;
+    justify-content: center;
+    text-align: center;
+    overflow: hidden;
+    margin:20px;
+
+}
+
+/*  styles of user templates  */
+.profilecontainer{
+    background-color: black;
+    padding: 2vw ;
+    display: grid;
+    grid-template-columns: repeat(auto-fill,minmax(280px,1fr) ); 
+    row-gap: 2vw;
+    margin:0 5%;
+    
+}
+.profilecard{
+    color: white;
+    height:100%;
+    background-color: rgb(131, 58, 199);
+    border-radius: 0.5rem;
+    display: grid;
+    justify-content: center;
+    text-align: center;
+    overflow: hidden;
+    margin:20px;
+
+}
+.profile_img{
+    height:250px;
+    width:250px;   
+
+}

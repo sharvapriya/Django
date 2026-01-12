@@ -1,0 +1,19 @@
+{% extends 'main.html' %}
+{% block content %}
+<p>User-Profile</p>
+<div>{{User_Profile.name}}</div>
+<div>{{User_Profile.email}}</div>
+<div>{{User_Profile.bio}}</div>
+
+<div>Projects</div>
+
+{% for skill in User_Profile.mohan.all %}    
+      <!--  replace mohan with skill_set (every thing in small)  also in user=> models.py remove that relate_name parameter alone in owner column-->
+<p>{{skill.name}}</p>
+
+<p>{{skill.description}}</p>
+
+{% endfor %}
+
+
+{% endblock content %}

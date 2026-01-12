@@ -1,0 +1,15 @@
+{% extends 'main.html' %}
+
+{% block content %}
+   <form method="POST" enctype="multipart/form-data">
+
+    {% csrf_token %}        <!-- -- csrf token is used to ensure no detail is missed .  -->
+   
+    {% for x in forms %}
+        <div>{{x.label}}</div>
+        <div>{{x}}</div>
+    {% endfor %}
+    <button>Submit</button>
+
+   </form>
+{% endblock content %}
